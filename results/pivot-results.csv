@@ -1,0 +1,11 @@
+pivot,input_type,n,median_ms_of_5,correct
+last-element,random,10000,0.922383,1
+median-of-three,random,10000,0.946449,1
+last-element,sorted,10000,46.203,1
+median-of-three,sorted,10000,0.157807,1
+last-element,reversed,10000,41.1113,1
+median-of-three,reversed,10000,0.282574,1
+last-element,random,50000,5.40184,1
+median-of-three,random,50000,5.4978,1
+median-of-three,sorted,50000,0.949414,1
+median-of-three,reversed,50000,1.57464,1
